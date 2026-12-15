@@ -6,7 +6,7 @@ using Cirreum.Messaging.Batching;
 using Cirreum.Runtime.Messaging;
 using Cirreum.Runtime.Messaging.Batching;
 using Cirreum.Runtime.Messaging.Receiving;
-using Microsoft.AspNetCore.Hosting;
+using Cirreum.Runtime;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;

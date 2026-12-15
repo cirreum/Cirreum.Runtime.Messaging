@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Breaking
+
+- The extension methods (`AddMessaging()`) moved from the `Microsoft.AspNetCore.Hosting` namespace to
+  `Cirreum.Runtime`. The package does not use ASP.NET Core, and `Cirreum.Runtime` is the namespace an
+  application already imports for `DomainApplication`. See `MIGRATION-v4.md`.
+
+### Updated
+
+- Updated NuGet packages (.NET 10.0.16 security servicing wave).
+
 ## [3.2.2] - 2026-11-29
 
 ### Updated
